@@ -38,7 +38,7 @@ const subscriberUser = async () => {
 
     console.log("Subscription object:", subscription);
     console.log("Sending subscription to server...");
-    const response = await axios.post("http://localhost:9000/subscribe", {
+    const response = await axios.post("https://backend-app-rk04.onrender.com/subscribe", {
       subscription,
     });
     console.log("Subscribe response:", response.data);
@@ -54,7 +54,7 @@ const subscriberUser = async () => {
 const sendNotification = async () => {
   try {
     // Check status first
-    const statusResponse = await axios.get("http://localhost:9000/status");
+    const statusResponse = await axios.get("https://backend-app-rk04.onrender.com/status");
     console.log("Server status:", statusResponse.data);
 
     if (statusResponse.data.subscriptions === 0) {
@@ -62,7 +62,7 @@ const sendNotification = async () => {
       return;
     }
 
-    const response = await axios.post("http://localhost:9000/send");
+    const response = await axios.post("https://backend-app-rk04.onrender.com/send");
     console.log("Send response:", response.data);
     alert(`✅ ${response.data.message}`);
 
@@ -82,7 +82,7 @@ const sendNotification = async () => {
 
 const checkStatus = async () => {
   try {
-    const response = await axios.get("http://localhost:9000/status");
+    const response = await axios.get("https://backend-app-rk04.onrender.com/status");
     console.log("Status:", response.data);
     alert(
       `Server Status:\n- Subscriptions: ${response.data.subscriptions}\n- Status: ${response.data.message}`,
