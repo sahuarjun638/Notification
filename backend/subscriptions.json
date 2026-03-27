@@ -1,0 +1,18 @@
+[
+  {
+    "endpoint": "https://wns2-pn1p.notify.windows.com/w/?token=BQYAAABwZNqotKW3V0%2fLv%2f9yFya2DcDJokZaSPwLQGuSf53c%2b%2fhJeY%2fsHsqb73If6hTSNzeW3w72kixcM0xb6qmprnTwkmtYc%2bF0KpmqGkGfzJC93%2b4zYZ9KHG21iZs9HF6CUvmHmsAPh8z%2bnlX%2bqsUB3IKZj%2biwsRwUxTzjD35XS3g8Oi%2fNw05UJcYX8sX%2bpIROheLzCdHmgqGxODP7x3FHIBYo0QGvaifXIV1oiBJu46JrzOpvZElMA2wRY7JYLe6aes2J3aBGI%2fwDBZFgvGWPaRveloCqbBOniow2E2AOFk5H5LZQqfVn1QT97c1qp4yfilk%3d",
+    "expirationTime": null,
+    "keys": {
+      "p256dh": "BDXPT7R3q-qwyWtlhiYelWFqLY4g8NEyG3CeCBZ-zXxfaTrbA04tVPe1l29edUurqySeWeIrJ4foUWYtl_hY-b0",
+      "auth": "Gjp0i4oP9t0u0KlX7JLW8g"
+    }
+  },
+  {
+    "endpoint": "https://fcm.googleapis.com/fcm/send/fxuKvuNEFMI:APA91bG7eB4kqp0DaEU3mQq3vkiqrOqpgSOyNtZqwEFwVqQObYgQlw4oJOZmvkHiForpg18oYcAZvGoRchu9joRpJ8wyJNpb92x-OlB0WNQRR2ilB35WVySrP5xoCsgAN6U8TN1-yOyl",
+    "expirationTime": null,
+    "keys": {
+      "p256dh": "BK9WKQAmhkE12dajhKZxKnnu9MnmrvsLfM5xe-UNCRo0_AJfPl_2jPH7LoqH-RaX5rh4gpELLQW_oomQxpRm-D0",
+      "auth": "Nk_m4xKYOpWgIYBWBTUYUg"
+    }
+  }
+]
